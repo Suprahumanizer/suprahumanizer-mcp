@@ -1,6 +1,6 @@
 {
   "name": "suprahumanizer-mcp",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "description": "Open HTML and Markdown in a visual editor, rephrase selected passages and save approved changes. Includes a local MCP server.",
   "keywords": [
     "claude",

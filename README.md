@@ -2,6 +2,14 @@
 
 Open a page in your browser, rephrase selected text and save the changes you accept. You can use the editor on its own or with a local MCP client.
 
+## Rephrase pages or a long article in chat
+
+With SupraHumanizer connected, ask **“Supra, rephrase all the HTML pages in this folder.”** Your assistant needs access to the files. You can also paste a long article and ask for a rewrite. The review instructions are built in.
+
+Supra supplies the rewrite. Your assistant compares it with the original and gives one report covering what changed, stayed the same, failed or could not be checked. It distinguishes drafts from saved files. For anything that needs checking, look for the location, short quotes and the reason. For example, **pricing.html, paragraph 2** changed “$10 a month” to “$10 a year,” changing the billing period.
+
+The assistant flags possible mistakes without silently fixing or rerunning the rewrite. It can miss issues, so check important details before publishing.
+
 ## Start in your project folder
 
 Use [Node.js](https://nodejs.org/) 24 LTS or newer. The minimum version is 20.3.
