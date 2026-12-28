@@ -12,7 +12,7 @@ npx suprahumanizer-mcp edit
 
 If npm asks to install the package, confirm the prompt. Keep the terminal open. If a browser tab doesn't open, follow the private link printed in the terminal.
 
-1. Click **Sign in to rephrase** and authorize the editor in your browser. If you close the tab, click **Reopen sign-in tab**. You can preview pages and select text while signed out.
+1. Click **Sign in to rephrase** and authorize the editor in your browser. If you close the tab, click **Reopen sign-in tab**. If pop-ups are blocked, choose **Copy sign-in link** and paste it into a new browser tab. You can preview pages and select text while signed out.
 2. Click **Choose File from Computer** or drop an HTML, Markdown, MDX or text file onto the editor.
 3. Click a sentence or drag across up to 20 passages. Choose **Exact words** for just the highlighted phrase. Short selections can use nearby text. Set **Paragraph context** to **Off** to omit it.
 4. Press **Rephrase** to preview a suggestion. Check names and numbers. **Accept** saves it immediately to a writable file. **Accept all** saves the whole batch. The toolbar’s **Undo** or Ctrl+Z restores the previous version, including on disk.
