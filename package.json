@@ -1,0 +1,36 @@
+{
+  "name": "suprahumanizer-mcp",
+  "version": "1.1.1",
+  "description": "Open HTML and Markdown in a visual editor, rephrase selected passages and save approved changes. Includes a local MCP server.",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "codex",
+    "copywriting",
+    "mcp",
+    "rephrase",
+    "rewrite",
+    "visual-editor"
+  ],
+  "homepage": "https://www.suprahumanizer.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Suprahumanizer/suprahumanizer-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Suprahumanizer/suprahumanizer-mcp/issues"
+  },
+  "license": "SEE LICENSE IN README.md",
+  "author": "SupraHumanizer",
+  "type": "module",
+  "bin": {
+    "suprahumanizer-mcp": "cli.js"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  },
+  "files": [
+    "cli.js",
+    "THIRD_PARTY_LICENSES.txt"
+  ]
+}
