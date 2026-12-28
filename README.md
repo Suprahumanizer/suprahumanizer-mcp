@@ -12,7 +12,7 @@ npx suprahumanizer-mcp edit
 
 If npm asks to install the package, confirm the prompt. Keep the terminal open. If a browser tab doesn't open, follow the private link printed in the terminal.
 
-1. Click **Sign in** for full rewrites using your SupraHumanizer plan. You can try basic offline rewrites without an account.
+1. Click **Sign in to rephrase** and authorize the editor in your browser. If you close the tab, click **Reopen sign-in tab**. You can preview pages and select text while signed out.
 2. Click **Choose File from Computer** or drop an HTML, Markdown, MDX or text file onto the editor.
 3. Click a sentence or drag across up to 20 passages. Choose **Exact words** for just the highlighted phrase. Short selections can use nearby text. Set **Paragraph context** to **Off** to omit it.
 4. Press **Rephrase**. Check the suggestions, including any names and numbers. Click **Accept** or **Undo** for each.
@@ -37,7 +37,7 @@ URL mode opens a copy of the page. **Send** prints the edits in your terminal fo
 
 ## Connect a local MCP client
 
-The hosted ChatGPT connection cannot start a local editor or open project paths. Run the command above in your terminal or register the local server with an assistant.
+With the hosted SupraHumanizer connection, ask Codex or another assistant with project and terminal access to **open dashboard.html in the visual editor**. In ChatGPT, open **Revamp Studio**, click **Open Visual Editor** and choose your HTML file. To register the local server yourself, use the instructions below.
 
 **Claude Code**
 
@@ -74,7 +74,7 @@ Ask your assistant to open `docs/getting-started.md` in the Supra editor. In Cla
 
 ## Rewrite settings
 
-Rephrasing uses the word allowance of your plan. Basic offline rewrites ignore formality, length, emotion and spice.
+Rephrasing in the visual editor requires a connected account and uses your plan’s word allowance. After signing in, press **Rephrase** to submit your selection. Signing in alone uses no words.
 
 In a connected session, a target of up to 10 words defaults to 1× length and 30% rewrite strength. Both rise linearly to 2× and 100% at 150 words, then stay there. Length rounds to hundredths and strength to five percentage points. Each paragraph or block is counted separately. Set `lengthMultiplier` (0.5–2) or `rewritePct` (5–100) to override either setting. Supra returns the selected rewrite even when it changes a number, misses a length target or matches the original. Review names and numbers before applying edits.
 
