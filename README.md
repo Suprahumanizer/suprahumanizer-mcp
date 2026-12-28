@@ -15,8 +15,8 @@ If npm asks to install the package, confirm the prompt. Keep the terminal open. 
 1. Click **Sign in to rephrase** and authorize the editor in your browser. If you close the tab, click **Reopen sign-in tab**. You can preview pages and select text while signed out.
 2. Click **Choose File from Computer** or drop an HTML, Markdown, MDX or text file onto the editor.
 3. Click a sentence or drag across up to 20 passages. Choose **Exact words** for just the highlighted phrase. Short selections can use nearby text. Set **Paragraph context** to **Off** to omit it.
-4. Press **Rephrase**. Check the suggestions, including any names and numbers. Click **Accept** or **Undo** for each.
-5. Click **Save**. Your browser may ask for permission to write, offer a save dialog or download a copy. Use **Open page** to choose another file. Press Ctrl+C in the terminal when finished.
+4. Press **Rephrase** to preview a suggestion. Check names and numbers. **Accept** saves it immediately to a writable file. **Accept all** saves the whole batch. The toolbar’s **Undo** or Ctrl+Z restores the previous version, including on disk.
+5. Wait for the saved confirmation. If your browser needs permission, approve the write. If it cannot write to the original, use **Save** to choose a destination or download a copy. Use **Open page** to choose another file. Press Ctrl+C in the terminal when finished.
 
 ### Save directly to a project file
 
@@ -24,7 +24,7 @@ If npm asks to install the package, confirm the prompt. Keep the terminal open. 
 npx suprahumanizer-mcp edit index.html
 ```
 
-Replace `index.html` with a file path. **Save** writes only accepted changes to that file, without a backup. Keep a copy or use version control. If the file changes on disk during editing, reopen it before saving. Scripts in local HTML files are disabled.
+Replace `index.html` with a file path. **Accept** writes only the approved text. Undo history lasts for the editing session. Use version control for a permanent history. If another editor changes the file, reopen it to review the latest text. **Retry save** retries a failed write without another rewrite. Scripts in local HTML files are disabled.
 
 ### Preview a running app or website
 
@@ -33,7 +33,9 @@ npx suprahumanizer-mcp edit localhost:3000/pricing
 npx suprahumanizer-mcp edit https://example.com --interactive
 ```
 
-URL mode opens a copy of the page. **Send** prints the edits in your terminal for you to apply to the source. Opening a URL never writes project files.
+Start the editor from the project root. For a running localhost app, **Accept** updates matching source text in the project. The editor reports the file it saved. **Undo** reverses that edit. Refresh the app if it does not reload automatically.
+
+An automatic write requires a unique match in supported HTML, JSX/TSX, display strings or translation JSON. For public URLs, ambiguous matches or complex markup, look for **Source not updated**. The editor sends the proposed changes to your local assistant or terminal for review. The editor never deploys a site.
 
 ## Connect a local MCP client
 
@@ -70,7 +72,7 @@ Sign in to your [SupraHumanizer](https://www.suprahumanizer.com) account in the 
 npx -y suprahumanizer-mcp login
 ```
 
-Ask your assistant to open `docs/getting-started.md` in the Supra editor. In Claude Code you can also type `/mcp__supra__edit-page`. For a URL, the assistant receives your edits and can apply them to the source.
+Ask your assistant to open `docs/getting-started.md` or a page of the running project in the Supra editor. In Claude Code you can also type `/mcp__supra__edit-page`. For a website, assistants should monitor `get_page_edits` or the terminal, skip saved batches and apply unresolved wording only to a verified project source.
 
 ## Rewrite settings
 
